@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startup Bhart | India’s Smart Digital Growth Partner</title>
+    <meta name="description" content="Build your startup with experts. Startup Bhart is India’s smart digital growth partner helping you build brands, systems, and scalable startups.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-accent">Startup</span>Bhart
+            </div>
+            <nav>
+                <a href="#contact" class="nav-cta">Pre-Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="badge">
+                        <i data-lucide="sparkles"></i>
+                        Coming Soon
+                    </span>
+                    <h1 class="hero-title">Build Your Startup <br><span class="gradient-text">With Experts</span></h1>
+                    <p class="hero-subtitle">India’s Smart Digital Growth Partner</p>
+                    <p class="hero-description">We don’t just provide services — we build brands, systems, and scalable startups.</p>
+                    <div class="hero-highlight">
+                        <i data-lucide="shield-check"></i>
+                        <span>From idea to execution — we help you grow digitally.</span>
+                    </div>
+                    <div class="hero-actions">
+                        <a href="tel:+919564392070" class="btn btn-primary">
+                            <i data-lucide="zap"></i>
+                            Pre-Book Your Slot Now
+                        </a>
+                        <a href="https://wa.me/918337004170" class="btn btn-secondary">
+                            <i data-lucide="message-circle"></i>
+                            WhatsApp Us
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="image-wrapper">
+                        <!-- Animated Startup Growth SVG -->
+                        <svg class="startup-svg" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="rocketGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:var(--primary-purple);stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:var(--primary-indigo);stop-opacity:1" />
+                                </linearGradient>
+                                <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                                    <feGaussianBlur stdDeviation="5" result="blur" />
+                                    <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                                </filter>
+                            </defs>
+                            
+                            <!-- Background Grid/Network -->
+                            <g class="network-bg" stroke="rgba(255,255,255,0.05)" stroke-width="1">
+                                <line x1="100" y1="0" x2="100" y2="500" />
+                                <line x1="200" y1="0" x2="200" y2="500" />
+                                <line x1="300" y1="0" x2="300" y2="500" />
+                                <line x1="400" y1="0" x2="400" y2="500" />
+                            </g>
+
+                            <!-- Growth Chart -->
+                            <path class="growth-path" d="M50,400 Q150,380 200,300 T350,200 T450,50" fill="none" stroke="var(--accent-cyan)" stroke-width="3" stroke-linecap="round" filter="url(#glow)" />
+                            <circle class="growth-point" cx="450" cy="50" r="6" fill="var(--accent-gold)" filter="url(#glow)" />
+
+                            <!-- Rocket Ship -->
+                            <g class="rocket-group">
+                                <!-- Flame -->
+                                <path class="flame" d="M250,380 Q230,420 250,450 Q270,420 250,380" fill="var(--accent-gold)" filter="url(#glow)" />
+                                <!-- Body -->
+                                <path d="M250,250 C230,300 230,360 230,380 L270,380 C270,360 270,300 250,250" fill="url(#rocketGradient)" />
+                                <!-- Nose -->
+                                <path d="M250,220 C240,230 230,250 230,250 L270,250 C270,250 260,230 250,220" fill="#fff" opacity="0.9" />
+                                <!-- Window -->
+                                <circle cx="250" cy="300" r="8" fill="var(--bg-deep)" />
+                            </g>
+
+                            <!-- Floating Elements -->
+                            <circle class="float-node" cx="100" cy="150" r="4" fill="var(--primary-purple)" opacity="0.6" />
+                            <circle class="float-node" cx="400" cy="350" r="5" fill="var(--accent-cyan)" opacity="0.6" />
+                        </svg>
+                    </div>
+                    <div class="status-card">
+                        <p class="status-msg">
+                            <i data-lucide="construction"></i>
+                            Under Development
+                        </p>
+                        <p class="sub-msg">Stay tuned — something big is coming soon!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="cta-section">
+            <div class="container">
+                <div class="cta-card">
+                    <h2>Pre-Book Your Slot Today</h2>
+                    <p>Be the first to access our premium services and get priority support.</p>
+                    <div class="contact-info">
+                        <a href="tel:+919564392070" class="contact-link">
+                            <i data-lucide="phone-call"></i>
+                            <span>+91 8337004170</span>
+                        </a>
+                    </div>
+                    <div class="footer-note">
+                        <p>&copy; 2026 Startup Bhart. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
